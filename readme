@@ -1,0 +1,73 @@
+# 📊 Power BI Sales Dashboard
+
+## 📌 Project Overview
+
+This project presents an interactive **Power BI Sales Dashboard** designed to analyze sales performance, profitability, customer behavior, and regional trends. The dashboard transforms raw business data into meaningful visual insights that support data-driven decision-making.
+
+---
+
+## 🚀 Features
+
+* Interactive dashboard with slicers and filters
+* Sales and profit analysis
+* Regional and category-wise performance
+* Customer and product insights
+* KPI cards for quick business monitoring
+* Dynamic visualizations using charts and graphs
+
+---
+
+## 🛠️ Tools & Technologies
+
+* Microsoft Power BI
+* Power Query
+* DAX (Data Analysis Expressions)
+* Data Modeling
+* Data Cleaning & Transformation
+
+---
+
+## 📈 Dashboard Insights
+
+* Identified top-performing products and categories
+* Compared sales and profit across different regions
+* Analyzed customer purchasing patterns
+* Tracked KPIs for better business performance
+* Generated interactive reports for business analysis
+
+---
+
+## 📷 Dashboard Screenshots
+
+Screenshots are available in the **dashboard_screenshots** folder.
+
+---
+
+## 📁 Repository Contents
+
+* **.pbix** Power BI dashboard file
+* Dashboard screenshots
+* README documentation
+
+---
+
+## 🎯 Skills Demonstrated
+
+* Data Cleaning
+* Data Transformation
+* Data Visualization
+* Business Intelligence
+* Dashboard Design
+* KPI Analysis
+* DAX
+* Power Query
+
+---
+
+## 👨‍💻 Author
+
+**Venkatesh P**
+
+Aspiring Data Analyst | Power BI | Excel | SQL | Python
+
+Thank you for visiting this repository.
